@@ -40,7 +40,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.3;text-wrap:ba
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" aria-label="الأسطورة تيسير — Alostoramath"><img src="logo-h.jpg" alt="Alostoramath — الأستاذ بن شريف عبد الكريم" width="150" height="50"></a>
   <nav class="nav" aria-label="أقسام الموقع">
-    <a href="#features">الميزات</a><a href="#screens">لقطات</a><a href="#how">كيف أستعمله</a><a href="#demo">مثال</a><a href="#faq">أسئلة</a><a href="#contact">تواصل</a>
+    <a href="#features">الميزات</a><a href="#screens">لقطات</a><a href="#price">السعر</a><a href="#download">تحميل</a><a href="#help">مساعدة</a><a href="#how">كيف أستعمله</a><a href="#demo">مثال</a><a href="#faq">أسئلة</a><a href="#contact">تواصل</a>
   </nav>
 </div></header>
 
@@ -75,7 +75,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.3;text-wrap:ba
   <h1>تسيير ثانويتك كلها، <em>بضغطة زر</em></h1>
   <p class="lead">«الأسطورة تيسير» برنامج جزائري سريع الاستجابة وسهل الاستعمال، صُمّم لثانوية بأكملها: يعالج <b>أكثر من 5000 تلميذ في وقت واحد</b>، فيجمع العلامات ويحسب المعدلات والرتب لحظيًا، ويملأ وثيقة حجز النقاط الرسمية بالتقديرات والإرشادات لكل تلميذ.</p>
   <p class="lead" style="margin-top:-10px">تُملي العلامات بصوتك، أو تستورد ملف Excel، أو يرسلها الأستاذ من هاتفه.</p>
-  <div class="cta"><a class="btn main" href="#contact">اطلب التجربة المجانية</a><a class="btn alt" href="#screens">شاهد البرنامج</a></div>
+  <div class="cta"><a class="btn main" href="#contact">اطلب التجربة المجانية</a><a class="btn alt" href="#screens">شاهد البرنامج</a><a class="btn alt" href="#download">تحميل</a></div>
   <ul class="pills"><li>إملاء صوتي</li><li>استيراد Excel</li><li>وثيقة حجز النقاط</li><li>تطبيق الأستاذ</li><li>تجربة مجانية بقسم واحد</li></ul>
  </div>
  <figure class="shot"><img src="screen-home.jpg" alt="لوحة القيادة في برنامج الأسطورة تيسير وفيها 153 قسمًا و5935 تلميذًا" width="1280" height="704"><figcaption>لوحة القيادة: 153 قسمًا و5935 تلميذًا و23304 فرضًا واختبارًا (بيانات تجريبية)</figcaption></figure>
@@ -191,6 +191,48 @@ tr:last-child td{border-bottom:0}
 .faq details summary{font-size:17px;padding-inline-start:18px}
 .faq details summary::before{display:none}
 </style>
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.box h3{font-size:24px;color:var(--ink);margin-bottom:8px}
+.box ul{margin:8px 0 0;padding-inline-start:20px;color:var(--mute)}
+.box li{margin:4px 0}
+.big{font-family:var(--display);font-size:30px;color:var(--green);margin:4px 0 8px;line-height:1.3}
+.slogan{background:var(--green);color:var(--paper);text-align:center;padding:34px 20px}
+.slogan p{margin:0;font-family:var(--display);font-size:clamp(24px,4.5vw,40px);line-height:1.5}
+.slogan small{display:block;font-family:var(--body);font-size:16px;opacity:.9;margin-top:6px}
+</style>
+<section class="sec" id="price"><div class="wrap">
+  <h2>السعر والتفعيل</h2>
+  <p class="sub">للمؤسسات التربوية جميعها: الابتدائيات والمتوسطات والثانويات والمعاهد.</p>
+  <div class="two">
+    <div class="box"><h3>السعر</h3><p class="big">تواصل مع صاحب البرنامج</p><p style="margin:0;color:var(--mute)">يُحدَّد السعر مباشرة مع الأستاذ بن شريف عبد الكريم. اكتب له عبر إحدى الصفحات في الأسفل.</p></div>
+    <div class="box"><h3>مدة التفعيل</h3><p class="big">ثلاثة فصول كاملة</p><p style="margin:0;color:var(--mute)">يُفعَّل البرنامج بمفتاح خاص بحاسوب مؤسستك، ويبقى صالحًا إلى آخر مجلس أقسام في نهاية السنة الدراسية.</p></div>
+  </div>
+  <p style="color:var(--mute);margin:16px 0 0">النسخة التجريبية مجانية بقسم واحد كمثال، وتكفي لترى البرنامج يعمل قبل أن تشتري.</p>
+</div></section>
+
+<section class="sec" id="download"><div class="wrap">
+  <h2>تحميل البرنامج</h2>
+  <p class="sub">ملف تثبيت واحد لنظام Windows، من رابط مباشر بلا إعلانات ولا صفحات انتظار.</p>
+  <div class="cta"><a class="btn main" href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest">⬇ تحميل «الأسطورة تيسير» لنظام Windows</a></div>
+  <p style="color:var(--mute);margin:14px 0 0">في صفحة التحميل اختر الملف المنتهي بـ <kbd>.exe</kbd> من قائمة Assets. بعد التثبيت تفتح نافذة تطلب اسم مؤسستك فقط. قد يعرض Windows تحذيرًا لأن الملف جديد وغير موقَّع تجاريًا: اختر «مزيد من المعلومات» ثم «تشغيل على أي حال».</p>
+</div></section>
+
+<section class="sec" id="help"><div class="wrap">
+  <h2>حلول المشاكل الشائعة</h2>
+  <p class="sub">إن لم تجد حلًّا هنا فراسلني وأجيبك.</p>
+  <div class="how">
+    <details><summary>ثبّتُّ البرنامج ولم يظهر شيء</summary><div class="body"><p>افتح قائمة ابدأ وابحث عن «Alostora_app» أو افتح أيقونته من سطح المكتب. إن ظهر تحذير من Windows عند التثبيت فاختر «مزيد من المعلومات» ثم «تشغيل على أي حال». تأكد أيضًا أنك فككت الضغط عن الملف قبل تشغيله.</p></div></details>
+    <details><summary>كيف أفعّل البرنامج بعد الشراء؟</summary><div class="body"><p>من نافذة التفعيل في البرنامج انسخ رمز حاسوبك وأرسله إليّ، فأرسل لك مفتاحًا خاصًا به. المفتاح يعمل على ذلك الحاسوب وحده.</p></div></details>
+    <details><summary>الإملاء الصوتي لا يعمل</summary><div class="body"><p>يحتاج نموذج الصوت العربي إلى تحميل مرة واحدة عند أول استعمال، ثم يعمل بلا إنترنت. تأكد من توصيل الميكروفون ومن السماح للبرنامج باستعماله في إعدادات Windows.</p></div></details>
+    <details><summary>أريد استيراد أقسامي من ملف المنصة الرسمي</summary><div class="body"><p>من صفحة «الأقسام والتلاميذ» اضغط «استيراد من ملف المنصة (الرقمنة)» واختر ملف Excel الذي نزّلته من المنصة. ينشئ البرنامج قسمًا لكل ورقة ويضيف تلاميذه.</p></div></details>
+    <details><summary>أستاذ لا يملك تطبيق الهاتف</summary><div class="body"><p>يعطيك ملف Excel (أو فلاشة). من صفحة «الفروض والاختبارات» اضغط «استيراد ملف Excel (تلقائي)» واختر القسم والمادة.</p></div></details>
+    <details><summary>أين تُحفظ بياناتي؟</summary><div class="body"><p>على حاسوبك فقط. تأخذ نسخة احتياطية بزر واحد من الإعدادات، فاحتفظ بها على فلاشة.</p></div></details>
+    <details><summary>مشكلة أخرى</summary><div class="body"><p>راسلني على إحدى صفحاتي في قسم «تواصل» وصِف المشكلة ومعها صورة للشاشة إن أمكن.</p></div></details>
+  </div>
+</div></section>
+
 <section class="sec" id="faq"><div class="wrap">
   <h2>أسئلة يطرحها الأساتذة</h2>
   <p class="sub">إجابات قصيرة وصريحة.</p>
@@ -213,6 +255,7 @@ tr:last-child td{border-bottom:0}
 .who{margin-top:28px;color:var(--mute);max-width:64ch}
 footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--mute);font-size:14px}
 </style>
+<section class="slogan"><p>أبسط ممّا ترى، وأعمق ممّا تظنّ<small>الأسطورة مرّ من هنا، أفسحوا الطريق</small></p></section>
 <section class="contact" id="contact"><div class="wrap">
   <h2 style="font-size:clamp(28px,4.5vw,40px);color:var(--green)">تواصل معي</h2>
   <p class="sub" style="color:var(--mute);margin:8px 0 0">اطلب التجربة، أو رمز التفعيل، أو سؤالًا عن ملف منصتك. أكتب لك بنفسي.</p>
