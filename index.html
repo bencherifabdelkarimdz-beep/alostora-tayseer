@@ -222,7 +222,7 @@ tr:last-child td{border-bottom:0}
   <div id="android" style="margin:26px auto 0;max-width:560px;background:var(--card);border:2px solid var(--gold);border-radius:16px;padding:18px">
     <h3 style="margin:0 0 6px">📱 تطبيق «الأسطورة education» لتلاميذ البكالوريا</h3>
     <p style="color:var(--mute);margin:0 0 12px">دروس وسلاسل ومواضيع بصيغة PDF تعمل بدون إنترنت، للهاتف أندرويد. رابط تحميل مباشر.</p>
-    <a class="btn main" href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest/download/Alostora_Education.apk" download>⬇ تحميل التطبيق (أندرويد)</a>
+    <a class="btn main" id="apkbtn" href="Alostora_Education.apk.part0">⬇ تحميل التطبيق (أندرويد)</a>
     <p style="color:var(--mute);margin:12px 0 0;font-size:.9em">بعد التنزيل افتح الملف واسمح بالتثبيت من هذا المصدر إن طلب الهاتف ذلك.</p>
   </div>
   <p style="color:var(--mute);margin:14px 0 0">نسخة Windows 7 مخصصة للأجهزة القديمة (64 بت، مع التحديث SP1)، وإن كان حاسوبك Windows 10 أو 11 فحمّل النسخة الأولى. لم يُعثر على الملف؟ <a href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest">افتح صفحة الإصدارات</a>. بعد التثبيت تفتح نافذة تطلب اسم مؤسستك فقط. قد يعرض Windows تحذيرًا لأن الملف جديد وغير موقَّع تجاريًا: اختر «مزيد من المعلومات» ثم «تشغيل على أي حال».</p>
@@ -277,5 +277,16 @@ footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--mute);fo
   <p class="who">صاحب البرنامج: الأستاذ بن شريف عبد الكريم، أستاذ رياضيات ومطوّر برامج وتطبيقات حماية وتشفير. يطوّر البرنامج بنفسه ويصل إليه الأساتذة عبر صفحاته.</p>
 </div></section>
 <footer><div class="wrap"><img src="logo-v.jpg" alt="Alostoramath" width="120" height="99" style="height:70px;width:auto;border-radius:8px;display:block;margin:0 0 10px">© 2026 الأستاذ بن شريف عبد الكريم (Alostoramath). جميع الحقوق محفوظة. البرنامج غير تابع لوزارة التربية الوطنية.</div></footer>
+<script>
+document.getElementById('apkbtn').addEventListener('click',async function(e){
+  e.preventDefault();var b=this,t=b.textContent;b.textContent='⏳ جارٍ التحميل…';
+  try{
+    var parts=['Alostora_Education.apk.part0','Alostora_Education.apk.part1'],bufs=[];
+    for(var i=0;i<parts.length;i++){var r=await fetch(parts[i]);if(!r.ok)throw 0;bufs.push(await r.arrayBuffer())}
+    var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(bufs,{type:'application/vnd.android.package-archive'}));
+    a.download='Alostora_Education.apk';document.body.appendChild(a);a.click();a.remove();b.textContent='✔ تم التحميل — افتح الملف لتثبيته';
+  }catch(x){b.textContent=t;alert('تعذر التحميل، حاول مرة أخرى.')}
+});
+</script>
 </body>
 </html>
