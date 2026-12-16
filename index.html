@@ -3,287 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الأسطورة تيسير</title>
-<meta name="claude:search" content="صفحة تعريف ببرنامج الأسطورة تيسير لإدارة علامات التلاميذ في المؤسسات التربوية الجزائرية: الإملاء الصوتي، استيراد Excel، ملء وثيقة حجز النقاط الرسمية، تطبيق الأستاذ، شروحات الاستعمال وطرق التواصل. صفحة عربية من اليمين إلى اليسار بألوان الأخضر والذهبي.">
+<title>الأسطورة store — البرامج الرسمية للأستاذ بن شريف عبد الكريم</title>
+<meta name="claude:search" content="صفحة رئيسية عربية تعرض سوق برامج الأستاذ بن شريف عبد الكريم: بطاقات لثلاثة برامج (تيسير لتسيير العلامات، وتطبيق education للتلاميذ، وGSM Flexy Pro لتعبئة الرصيد قيد الإعداد) وخطوات الشراء والتفعيل. بألوان الأخضر والذهبي من اليمين إلى اليسار. تشبه صفحة متجر تطبيقات.">
+<meta name="description" content="سوق البرامج الرسمية للأستاذ بن شريف عبد الكريم (Alostoramath): الأسطورة تيسير لتسيير علامات المؤسسات التربوية، وتطبيق الأسطورة education لتلاميذ البكالوريا، والأسطورة GSM Flexy Pro لتعبئة الرصيد.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  /* فكرة التخطيط: عمود واحد مقروء، يتصدّره عنوان كبير بخط لالزار، وأقسام بخطوط ذهبية رفيعة */
-  --paper:#f7f4ec; --card:#fffdf8; --ink:#1d2a24; --mute:#5d6b63; --green:#1f6f4a; --gold:#b98622; --line:#e3dcc9; --soft:#e9f2ec;
-  --display:'Lalezar','Reem Kufi',system-ui,sans-serif; --body:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121a16;--card:#18221d;--ink:#eef2ee;--mute:#a4b2a9;--green:#5fc08c;--gold:#e0b04f;--line:#2b3a32;--soft:#1a2b22;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#121a16;--card:#18221d;--ink:#eef2ee;--mute:#a4b2a9;--green:#5fc08c;--gold:#e0b04f;--line:#2b3a32;--soft:#1a2b22;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.85;font-size:17px}
-a{color:var(--green)}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.3;text-wrap:balance;margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="market.css">
 </head>
 <body>
-
-<style>
-.top{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
-.brand{display:block;background:#fff;border-radius:10px;padding:2px 8px;line-height:0}.brand img{height:44px;width:auto;display:block}
-.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
-.nav a{color:var(--ink);text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
-.nav a:hover{border-color:var(--gold)}
-</style>
-<a href="#android" id="appbanner" style="display:block;text-align:center;text-decoration:none;color:#fff;font-weight:800;font-size:1.15rem;padding:12px 10px;background:linear-gradient(90deg,#b00018,#ff5a1f,#f5b301);box-shadow:0 3px 12px #0004;position:relative;z-index:50">📱 حمّل تطبيق الأسطورة — خاص بتلاميذ البكالوريا ⬇<small style="display:block;font-weight:600;font-size:.8rem;opacity:.95">دروس وسلاسل ومواضيع PDF بدون إنترنت • مجاني • أندرويد</small></a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="#top" aria-label="الأسطورة تيسير — Alostoramath"><img src="logo-h.jpg" alt="Alostoramath — الأستاذ بن شريف عبد الكريم" width="150" height="50"></a>
+  <a class="brand" href="./" aria-label="الأسطورة store — Alostoramath"><img src="logo-h.jpg" alt="Alostoramath — الأستاذ بن شريف عبد الكريم" width="150" height="50"></a>
   <nav class="nav" aria-label="أقسام الموقع">
-    <a href="#features">الميزات</a><a href="#screens">لقطات</a><a href="#price">السعر</a><a href="#download">تحميل</a><a href="#android" style="color:#b98622;font-weight:700">📱 تطبيق الأندرويد</a><a href="#help">مساعدة</a><a href="#how">كيف أستعمله</a><a href="#demo">مثال</a><a href="#faq">أسئلة</a><a href="#contact">تواصل</a>
+    <a href="./" aria-current="page">كل البرامج</a><a href="tayseer.html">الأسطورة تيسير</a><a href="education.html">الأسطورة education</a><a href="gsmflexy.html">الأسطورة GSM Flexy Pro</a><a href="./#buy">كيف أشتري</a><a href="#contact">تواصل</a>
   </nav>
 </div></header>
-
-<style>
-.hero{padding:64px 0 44px;border-bottom:1px solid var(--line)}
-.hero .kick{color:var(--gold);font-weight:600;letter-spacing:0;margin:0 0 10px}
-.hero h1{font-size:clamp(40px,8vw,74px);color:var(--green)}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p.lead{max-width:60ch;font-size:19px;color:var(--ink);margin:18px 0 26px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 22px;border-radius:10px;text-decoration:none;font-weight:600;border:2px solid var(--green)}
-.btn.main{background:var(--green);color:var(--paper)}
-.btn.alt{color:var(--green);background:transparent}
-.btn:hover{box-shadow:0 0 0 3px var(--soft)}
-.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;padding:0;list-style:none}
-.pills li{background:var(--soft);color:var(--green);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600}
-</style>
-<style>
-.herogrid{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
-@media(min-width:900px){.herogrid{grid-template-columns:1.05fr 1fr}}
-.shot{margin:0}
-.shot img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
-.shot figcaption{color:var(--mute);font-size:14px;margin-top:8px;text-align:center}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:30px}
-.stat{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:12px 14px}
-.stat b{display:block;font-family:var(--display);font-size:32px;color:var(--green);font-weight:400;line-height:1.2}
-.stat span{color:var(--mute);font-size:14.5px}
-</style>
-<section class="hero" id="top"><div class="wrap"><div class="herogrid">
- <div>
-  <p class="kick">برنامج للإدارة والأستاذ · يعمل على حاسوبك بلا إنترنت</p>
-  <h1>تسيير ثانويتك كلها، <em>بضغطة زر</em></h1>
-  <p class="lead">«الأسطورة تيسير» برنامج جزائري سريع الاستجابة وسهل الاستعمال، صُمّم لثانوية بأكملها: يعالج <b>أكثر من 5000 تلميذ في وقت واحد</b>، فيجمع العلامات ويحسب المعدلات والرتب لحظيًا، ويملأ وثيقة حجز النقاط الرسمية بالتقديرات والإرشادات لكل تلميذ.</p>
-  <p class="lead" style="margin-top:-10px">تُملي العلامات بصوتك، أو تستورد ملف Excel، أو يرسلها الأستاذ من هاتفه.</p>
-  <div class="cta"><a class="btn main" href="#contact">اطلب التجربة المجانية</a><a class="btn alt" href="#screens">شاهد البرنامج</a><a class="btn alt" href="#download">تحميل</a><a class="btn alt" href="#android">📱 تطبيق «الأسطورة education» للهاتف</a></div>
-  <ul class="pills"><li>إملاء صوتي</li><li>استيراد Excel</li><li>وثيقة حجز النقاط</li><li>تطبيق الأستاذ</li><li>تجربة مجانية بقسم واحد</li></ul>
- </div>
- <figure class="shot"><img src="screen-home.jpg" alt="لوحة القيادة في برنامج الأسطورة تيسير وفيها 153 قسمًا و5935 تلميذًا" width="1280" height="704"><figcaption>لوحة القيادة: 153 قسمًا و5935 تلميذًا و23304 فرضًا واختبارًا (بيانات تجريبية)</figcaption></figure>
-</div>
-<div class="stats">
- <div class="stat"><b>+5000</b><span>تلميذ في برنامج واحد</span></div>
- <div class="stat"><b>~2 ث</b><span>لحساب معدلات 153 قسمًا (5935 تلميذًا)</span></div>
- <div class="stat"><b>900 ألف+</b><span>علامة في الاختبار الداخلي</span></div>
- <div class="stat"><b>بلا إنترنت</b><span>البيانات على حاسوبك</span></div>
-</div>
-<p style="color:var(--mute);font-size:13.5px;margin:10px 0 0">الأرقام من اختبار داخلي على بيانات تجريبية (ثانوية افتراضية بـ 153 قسمًا و5935 تلميذًا و903 456 علامة)، وقد تختلف السرعة بحسب حاسوبك.</p>
+<section class="hero" id="top"><div class="wrap two">
+  <div>
+    <p class="kick">برامج جزائرية بتوقيع الأستاذ بن شريف عبد الكريم</p>
+    <h1><em>الأسطورة</em> <bdi>store</bdi></h1>
+    <p class="lead">متجر برامجي الرسمية في مكان واحد. لكل برنامج صفحة تشرح ما يفعله ولمن صُمّم، وطريقة التجربة أو التحميل، وكيف تتواصل معي لتفعيله.</p>
+    <div class="cta"><a class="btn main" href="#programs">تصفّح البرامج</a><a class="btn alt" href="#compare">قارن بينها</a><a class="btn alt" href="#contact">تواصل</a></div>
+  </div>
+  <aside class="ownercard" aria-label="صاحب البرامج">
+    <img src="ustaz.jpg" alt="الأستاذ بن شريف عبد الكريم" width="170" height="170">
+    <b>الأستاذ بن شريف عبد الكريم</b>
+    <span>أستاذ رياضيات ومطوّر برامج وتطبيقات حماية وتشفير</span>
+    <em>أبسط ممّا ترى، وأعمق ممّا تظنّ</em>
+  </aside>
 </div></section>
 
-<style>
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.gal .shot.wide{grid-column:1/-1}
-</style>
-<section class="sec" id="screens"><div class="wrap">
-  <h2>لقطات من البرنامج</h2>
-  <p class="sub">صور حقيقية من البرنامج وهو يعمل، ببيانات تجريبية لا تخص أي تلميذ.</p>
-  <div class="gal">
-    <figure class="shot wide"><img loading="lazy" src="screen-classes.jpg" alt="صفحة الأقسام والتلاميذ في البرنامج" width="1280" height="704"><figcaption>الأقسام والتلاميذ: بحث فوري، تعديل بنقرتين، استيراد من Excel أو من ملف المنصة</figcaption></figure>
-    <figure class="shot"><img loading="lazy" src="screen-start.jpg" alt="نافذة البدء وتسجيل المؤسسة" width="795" height="526"><figcaption>البدء في ثوانٍ: اسم المؤسسة ثم الدخول</figcaption></figure>
-    <figure class="shot" style="display:grid;place-items:center;background:#fff;border-radius:12px;border:1px solid var(--line);padding:16px"><img loading="lazy" src="logo-v.jpg" alt="شعار Alostoramath" width="520" height="431" style="max-width:340px;border:0;box-shadow:none;border-radius:0"><figcaption style="color:#555">الأستاذ بن شريف عبد الكريم</figcaption></figure>
+<section class="sec" id="programs"><div class="wrap">
+  <h2>البرامج</h2>
+  <p class="sub">ثلاثة برامج، اثنان منها متاحان الآن وواحد قيد الإعداد.</p>
+  <div class="products">
+
+    <article class="prod">
+      <div class="band"><span class="ico" aria-hidden="true">🏫</span><h3>الأسطورة تيسير</h3></div>
+      <div class="inner">
+        <div class="meta"><span class="badge">Windows 7 / 10 / 11</span><span class="badge">متاح</span></div>
+        <p>برنامج لتسيير علامات ثانوية كاملة: يحسب المعدلات والرتب، ويملأ وثيقة حجز النقاط الرسمية بالتقديرات والإرشادات. يرافقه <b>تطبيق الأستاذ</b> على الهاتف لإرسال العلامات.</p>
+        <ul>
+          <li>إملاء صوتي للعلامات واستيراد من Excel.</li>
+          <li>يتسع لأكثر من 5000 تلميذ، وبياناتك على حاسوبك.</li>
+        </ul>
+        <dl class="spec"><dt>لمن؟</dt><dd>المؤسسات التربوية (ثانويات)</dd><dt>السعر</dt><dd>تجربة مجانية بقسم واحد، والسعر بالتواصل</dd></dl>
+        <div class="cta"><a class="btn main" href="tayseer.html">التفاصيل والتجربة</a><a class="btn alt" href="tayseer.html#download">تحميل</a></div>
+      </div>
+    </article>
+
+    <article class="prod">
+      <div class="band"><span class="ico" aria-hidden="true">🎓</span><h3>الأسطورة education</h3></div>
+      <div class="inner">
+        <div class="meta"><span class="badge">أندرويد</span><span class="badge free">مجاني</span></div>
+        <p>تطبيق للتلميذ ومرجع للدراسة من الأولى إلى الثالثة ثانوي: دروس وتمارين وسلاسل مراجعة وفروض واختبارات بملفات PDF تعمل بلا إنترنت.</p>
+        <ul>
+          <li>ملخصات الفصل الأول وموضوع تحضيري بالحل المفصل.</li>
+          <li>أفواج الدعم الحضوري وطلب حصة خاصة على زوم.</li>
+          <li>متجر لمجلات وكتب الأستاذ.</li>
+        </ul>
+        <dl class="spec"><dt>لمن؟</dt><dd>تلاميذ الثانوي والبكالوريا</dd><dt>السعر</dt><dd>مجاني</dd></dl>
+        <div class="cta"><a class="btn main" href="education.html">التفاصيل</a><a class="btn alt" href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest/download/Alostora_Education.apk" download>⬇ تحميل APK</a></div>
+      </div>
+    </article>
+
+    <article class="prod" style="border-top-color:var(--green)">
+      <div class="band"><span class="ico" aria-hidden="true">⚡</span><h3>الأسطورة GSM Flexy Pro</h3></div>
+      <div class="inner">
+        <div class="meta"><span class="badge">Windows</span><span class="badge soon">قريبًا</span></div>
+        <p>برنامج حاسوب لتعبئة رصيد الهواتف (فليكسي) بسرعة، صُمّم ليكون خفيفًا على الجهاز وسهلًا على صاحب المحل.</p>
+        <ul>
+          <li>سريع جدًا وسهل التحميل، واستجابته فورية.</li>
+          <li>تحديثات تلقائية دون تعطّل الإرسال.</li>
+        </ul>
+        <dl class="spec"><dt>لمن؟</dt><dd>أصحاب محلات تعبئة الرصيد</dd><dt>السعر</dt><dd>يُعلن عند الصدور (لا رابط تحميل بعد)</dd></dl>
+        <div class="cta"><a class="btn main" href="gsmflexy.html">اعرف أكثر</a><a class="btn alt" href="#contact">أبلغني عند صدوره</a></div>
+      </div>
+    </article>
+
   </div>
 </div></section>
 
-<style>
-.sec{padding:56px 0;border-bottom:1px solid var(--line)}
-.sec h2{font-size:clamp(28px,4.5vw,40px);color:var(--green);margin-bottom:8px}
-.sec .sub{color:var(--mute);max-width:62ch;margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;border-top:4px solid var(--gold)}
-.card h3{font-size:22px;color:var(--ink);margin-bottom:6px}
-.card p{margin:0;color:var(--mute);font-size:16px}
-</style>
-<section class="sec" id="features"><div class="wrap">
-  <h2>ما الذي يفعله لك</h2>
-  <p class="sub">كل ميزة هنا موجودة في البرنامج فعلًا. ما لم يُبنَ بعد لا نذكره.</p>
+<section class="sec" id="compare"><div class="wrap">
+  <h2>مقارنة سريعة</h2>
+  <p class="sub">اختر البرنامج الذي يناسبك من نظرة واحدة.</p>
+  <div class="tbl"><table class="cmp">
+    <thead><tr><th>البرنامج</th><th>المنصة</th><th>لمن؟</th><th>الحالة</th><th>السعر</th></tr></thead>
+    <tbody>
+      <tr><td><a href="tayseer.html">الأسطورة تيسير</a></td><td>Windows 7 / 10 / 11</td><td>المؤسسات التربوية</td><td>متاح</td><td>بالتواصل (تجربة مجانية)</td></tr>
+      <tr><td><a href="education.html">الأسطورة education</a></td><td>أندرويد</td><td>تلاميذ الثانوي</td><td>متاح</td><td>مجاني</td></tr>
+      <tr><td><a href="gsmflexy.html">الأسطورة GSM Flexy Pro</a></td><td>Windows</td><td>محلات تعبئة الرصيد</td><td>قريبًا</td><td>يُعلن لاحقًا</td></tr>
+    </tbody></table></div>
+</div></section>
+
+<section class="sec" id="buy"><div class="wrap">
+  <h2>كيف أشتري وأفعّل؟</h2>
+  <p class="sub">الطريقة واحدة تقريبًا لكل البرامج المدفوعة، وبلا وسطاء.</p>
+  <ol class="steps">
+    <li><b>جرّب</b><span>حمّل النسخة التجريبية إن وُجدت، وتأكد أن البرنامج يناسبك.</span></li>
+    <li><b>راسلني</b><span>اكتب لي على إحدى صفحاتي لأحدّد معك السعر المناسب.</span></li>
+    <li><b>أرسل رمز جهازك</b><span>يعطيك البرنامج رمزًا خاصًا بحاسوبك، ترسله إليّ.</span></li>
+    <li><b>فعّل</b><span>أرسل لك مفتاح تفعيل يعمل على ذلك الحاسوب وحده.</span></li>
+  </ol>
+  <p style="color:var(--mute);margin:16px 0 0">ملاحظة: هذه الخطوات مكتوبة لبرنامج «الأسطورة تيسير». آلية بيع GSM Flexy Pro ستُعلن عند صدوره.</p>
+</div></section>
+
+<section class="sec" id="why"><div class="wrap">
+  <h2>لماذا برامج الأسطورة؟</h2>
   <div class="grid">
-    <article class="card"><h3>سرعة استجابة</h3><p>في اختبار داخلي على 5935 تلميذًا و153 قسمًا، حُسبت المعدلات السنوية لكل الأقسام في نحو ثانيتين.</p></article>
-    <article class="card"><h3>سعة لأكثر من 5000 تلميذ</h3><p>ثانوية كاملة بكل شعبها ومستوياتها وفصولها الثلاثة في برنامج واحد وقاعدة بيانات واحدة.</p></article>
-    <article class="card"><h3>سهولة الاستعمال</h3><p>واجهة عربية كاملة من اليمين إلى اليسار، وقوائم جانبية واضحة، وأزرار بأسماء مفهومة. تبدأ بإدخال اسم المؤسسة فقط.</p></article>
-    <article class="card"><h3>الإملاء الصوتي</h3><p>قل اسم التلميذ أو رقمه، ثم أملِ العلامات. لا يشترط ترتيب القائمة. يتطلب الاسم النموذج العربي.</p></article>
-    <article class="card"><h3>وثيقة حجز النقاط الرسمية</h3><p>يقرأ ملف المنصة ويملأ خانتي «التقديرات» و«الإرشادات» لكل تلميذ، ويضيف العلامات الناقصة من برنامجك. لا يمسّ ما كتبتَه.</p></article>
-    <article class="card"><h3>أقسامك من ملف المنصة</h3><p>يستورد الأقسام والتلاميذ برقم التعريف الوطني من الملف الرسمي نفسه، فلا تكتب قائمة بيدك.</p></article>
-    <article class="card"><h3>أي ملف Excel من أي أستاذ</h3><p>أستاذ لا يستعمل الهاتف؟ يعطيك ملفًا أو فلاشة، فتختار القسم والمادة وتطابق الأسماء وتحفظ.</p></article>
-    <article class="card"><h3>تطبيق الأستاذ</h3><p>يُدخل علاماته من هاتفه فتصلك موقّعة ومحمية من التعديل. وإن غاب الاتصال، يحفظها في ملف لفلاشة.</p></article>
-    <article class="card"><h3>كشوف تفسّر نفسها</h3><p>كشف نقاط لكل تلميذ فيه التقويم العام والإرشادات، مولَّدة من علاماته وغيابه وتطوره عن الفصل السابق.</p></article>
-    <article class="card"><h3>فضاء الأولياء والرسائل</h3><p>نشر النتائج للأولياء وإرسال رسالة نصية عند نشر العلامات، مع تنبيه الأرقام الناقصة.</p></article>
-    <article class="card"><h3>بياناتك على حاسوبك</h3><p>قاعدة البيانات ملف على جهازك، وتأخذ منها نسخة احتياطية بزر واحد.</p></article>
+    <article class="card"><h3>صنع جزائري</h3><p>يطوّرها أستاذ رياضيات ومبرمج من الجزائر، وتُكتب بالعربية للمستعمل الجزائري.</p></article>
+    <article class="card"><h3>بياناتك عندك</h3><p>برنامج «تيسير» يحفظ قاعدة بياناته على حاسوبك، فلا تُرسل علامات خارجه إلا إذا فعّلتَ بنفسك ربط تطبيق الأستاذ أو الرسائل.</p></article>
+    <article class="card"><h3>دعم مباشر</h3><p>تتواصل مع صاحب البرنامج نفسه، لا مع وسيط، عبر صفحاته.</p></article>
   </div>
 </div></section>
-
-<style>
-.how{display:grid;gap:12px;counter-reset:s}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0}
-summary{cursor:pointer;list-style:none;padding:14px 18px 14px 50px;font-weight:600;position:relative;font-size:18px}
-summary::-webkit-details-marker{display:none}
-summary::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--green);color:var(--paper);display:grid;place-items:center;font-size:15px}
-summary::after{content:"＋";position:absolute;inset-inline-end:16px;top:50%;transform:translateY(-50%);color:var(--gold)}
-details[open] summary::after{content:"－"}
-details .body{padding:0 18px 16px 18px;color:var(--mute)}
-details .body p{margin:0 0 8px}
-kbd{font-family:var(--body);background:var(--soft);color:var(--green);border-radius:6px;padding:1px 8px;font-weight:600;font-size:15px}
-</style>
-<section class="sec" id="how"><div class="wrap">
-  <h2>كيف أستعمله، خطوة خطوة</h2>
-  <p class="sub">اضغط على الخطوة لتفتحها. أسماء الأزرار مكتوبة كما تظهر في البرنامج.</p>
-  <div class="how">
-    <details open><summary>ثبّت البرنامج وافتحه</summary><div class="body"><p>شغّل ملف التثبيت، ثم افتح «الأسطورة» من قائمة Windows. في «حول» تجد رقم الإصدار.</p><p>النسخة التجريبية تعمل على <b>قسم واحد</b> دون حدّ زمني. لفتح كل الأقسام يلزمك رمز تفعيل خاص بجهازك، تطلبه مني عبر التواصل بإرسال رمز جهازك.</p></div></details>
-    <details><summary>أنشئ أقسامك</summary><div class="body"><p>في صفحة الأقسام اضغط <kbd>🏛 استيراد من ملف المنصة (الرقمنة)</kbd> واختر ملف «وثيقة حجز النقاط» الذي حمّلته من المنصة. يُنشأ قسم لكل ورقة وتدخل أسماء التلاميذ وأرقام تعريفهم.</p><p>أرقام الأولياء غير موجودة في ملف المنصة، فأضفها بالنقر المزدوج على الخانة إن أردت الرسائل.</p><p>وللتجربة فقط: <kbd>🧪 تحميل بيانات تجريبية</kbd> في نسخة فارغة.</p></div></details>
-    <details><summary>أدخل العلامات بالطريقة التي تناسبك</summary><div class="body"><p><b>بصوتك:</b> افتح الفرض واضغط الإملاء، قل «رقم 12» أو اسم التلميذ، ثم أملِ العلامات.</p><p><b>من Excel:</b> في صفحة الفروض اضغط <kbd>📥 استيراد ملف Excel (تلقائي)</kbd>. اختر القسم والمادة والفصل والنوع، راجع المطابقة، ثم احفظ. الملف الواحد يُدخل عمود علامات واحدًا في كل مرة.</p><p><b>من تطبيق الأستاذ:</b> يرسل الأستاذ علاماته الموقّعة من هاتفه. وإن كان بلا اتصال، يحفظ ملفًا ويسلّمه لك على فلاشة، فتضغط <kbd>💾 استيراد علامات من فلاشة</kbd> في صفحة الأساتذة.</p></div></details>
-    <details><summary>املأ وثيقة حجز النقاط الرسمية</summary><div class="body"><p>في صفحة الفروض اضغط <kbd>🏛 ملء وثيقة حجز النقاط الرسمية</kbd> واختر ملف المنصة. يحفظ البرنامج نسخة جديدة بجانب الأصلية باسم <b>…_مكتمل</b> فيها التقديرات والإرشادات لكل تلميذ في كل الأوراق.</p><p>راجع الملف ثم ارفعه إلى المنصة. ننصح برفع ورقة واحدة أولًا للتأكد من قبول المنصة للنصوص.</p></div></details>
-    <details><summary>اطبع الكشوف وانشر للأولياء</summary><div class="body"><p>من صفحة التقارير اختر القسم والفصل. كشف النقاط لكل تلميذ يحمل التقويم العام والإرشادات. وفي الفروض زر النشر يرسل رسالة للأولياء الذين أرقامهم صالحة.</p></div></details>
-  </div>
-</div></section>
-
-<style>
-.demo{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start}
-.tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
-table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;font-variant-numeric:tabular-nums}
-th,td{padding:9px 12px;text-align:start;border-bottom:1px solid var(--line)}
-th{background:var(--soft);color:var(--green);font-weight:600}
-tr:last-child td{border-bottom:0}
-.tag{font-weight:600;color:var(--green)}
-.tag.bad{color:#b3402a}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tag.bad{color:#f19a85}}
-:root[data-theme="dark"] .tag.bad{color:#f19a85}
-.note{font-size:14px;color:var(--mute);margin-top:10px}
-.how2 p{margin:0 0 12px}
-</style>
-<section class="sec" id="demo"><div class="wrap">
-  <h2>مثال على ما يُملأ</h2>
-  <div class="demo">
-    <div class="how2">
-      <p>تدخل العلامات الثلاث لكل تلميذ، فيحسب البرنامج معدل المادة بأوزانك ويكتب التقدير والإرشاد في عمودين جاهزين للرفع.</p>
-      <p>القواعد شفافة وليست تخمينًا: المعدل يحدّد التقدير، وإن كان الاختبار أضعف من التقييم المستمر بأربع نقاط فأكثر يُضاف إرشاد عن التدرب على الاختبارات.</p>
-      <p class="note">الأسماء في الجدول مختصرة وغير حقيقية، والعلامات للتوضيح فقط.</p>
-    </div>
-    <div class="tbl"><table>
-      <thead><tr><th>التلميذ</th><th>تقييم</th><th>فروض</th><th>اختبار</th><th>التقدير</th><th>الإرشاد</th></tr></thead>
-      <tbody>
-        <tr><td>تلميذ أ</td><td>18</td><td>18</td><td>17.5</td><td class="tag">ممتاز</td><td>مستوى ممتاز؛ واصل الاجتهاد وتوسّع في التمارين المعمّقة.</td></tr>
-        <tr><td>تلميذ ب</td><td>15</td><td>14</td><td>14</td><td class="tag">جيد جدًا</td><td>مستوى جيد جدًا؛ حافظ على الوتيرة وركّز على دقة التعليل.</td></tr>
-        <tr><td>تلميذ ج</td><td>10</td><td>2</td><td>2</td><td class="tag bad">ضعيف</td><td>نتائج ضعيفة؛ يلزم مجهود كبير ومتابعة الولي وحصص الدعم. تدرّب على اختبارات سابقة في الوقت المحدد.</td></tr>
-      </tbody></table></div>
-  </div>
-</div></section>
-
-<style>
-.faq{display:grid;gap:10px}
-.faq details summary{font-size:17px;padding-inline-start:18px}
-.faq details summary::before{display:none}
-</style>
-<style>
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.box h3{font-size:24px;color:var(--ink);margin-bottom:8px}
-.box ul{margin:8px 0 0;padding-inline-start:20px;color:var(--mute)}
-.box li{margin:4px 0}
-.big{font-family:var(--display);font-size:30px;color:var(--green);margin:4px 0 8px;line-height:1.3}
-.slogan{background:var(--green);color:var(--paper);text-align:center;padding:34px 20px}
-.slogan p{margin:0;font-family:var(--display);font-size:clamp(24px,4.5vw,40px);line-height:1.5}
-.slogan small{display:block;font-family:var(--body);font-size:16px;opacity:.9;margin-top:6px}
-</style>
-<section class="sec" id="price"><div class="wrap">
-  <h2>السعر والتفعيل</h2>
-  <p class="sub">للمؤسسات التربوية جميعها: الابتدائيات والمتوسطات والثانويات والمعاهد.</p>
-  <div class="two">
-    <div class="box"><h3>السعر</h3><p class="big">تواصل مع صاحب البرنامج</p><p style="margin:0;color:var(--mute)">يُحدَّد السعر مباشرة مع الأستاذ بن شريف عبد الكريم. اكتب له عبر إحدى الصفحات في الأسفل.</p></div>
-    <div class="box"><h3>مدة التفعيل</h3><p class="big">ثلاثة فصول كاملة</p><p style="margin:0;color:var(--mute)">يُفعَّل البرنامج بمفتاح خاص بحاسوب مؤسستك، ويبقى صالحًا إلى آخر مجلس أقسام في نهاية السنة الدراسية.</p></div>
-  </div>
-  <p style="color:var(--mute);margin:16px 0 0">النسخة التجريبية مجانية بقسم واحد كمثال، وتكفي لترى البرنامج يعمل قبل أن تشتري.</p>
-</div></section>
-
-<section class="sec" id="download"><div class="wrap">
-  <h2>تحميل البرنامج</h2>
-  <p class="sub">اختر النسخة المناسبة لحاسوبك. رابط مباشر بلا إعلانات ولا صفحات انتظار.</p>
-  <div class="cta" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
-    <a class="btn main" href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest/download/Alostora_Tayseer_Win10_11.exe">⬇ تحميل لنظام Windows 10 و 11</a>
-    <a class="btn" style="background:#fff;color:#1f6f4a;border:2px solid #1f6f4a" href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest/download/Alostora_Tayseer_Win7.exe">⬇ تحميل لنظام Windows 7</a>
-  </div>
-  <div id="android" style="margin:26px auto 0;max-width:560px;background:var(--card);border:2px solid var(--gold);border-radius:16px;padding:18px">
-    <h3 style="margin:0 0 6px">📱 تطبيق «الأسطورة education» لتلاميذ البكالوريا</h3>
-    <p style="color:var(--mute);margin:0 0 8px">تطبيق مجاني للهاتف أندرويد، من تصميم الأستاذ بن شريف عبد الكريم، مرجع لتلميذ البكالوريا في الجزائر:</p>
-    <ul style="text-align:start;margin:0 0 12px;padding-inline-start:20px;line-height:1.9">
-      <li>أقسام الأولى والثانية والثالثة ثانوي: دروس وتمارين وواجبات وسلاسل مراجعة وفروض واختبارات.</li>
-      <li>ملفات PDF تعمل <b>بدون إنترنت</b> وبسرعة وبلا إعلانات مزعجة.</li>
-      <li>ملخصات الفصل الأول كاملة، وموضوع تحضيري حصري بالحل المفصل.</li>
-      <li>أفواج الدعم الحضوري بكلمة سر، وطلب حصة خاصة على زوم.</li>
-      <li>متجر مجلات وكتب الأستاذ، وروابط صفحاته للتواصل.</li>
-    </ul>
-    <a class="btn main" id="apkbtn" href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest/download/Alostora_Education.apk" download>⬇ تحميل التطبيق (أندرويد)</a>
-    <p style="color:var(--mute);margin:12px 0 0;font-size:.9em">بعد التنزيل افتح الملف واسمح بالتثبيت من هذا المصدر إن طلب الهاتف ذلك.</p>
-  </div>
-  <p style="color:var(--mute);margin:14px 0 0">نسخة Windows 7 مخصصة للأجهزة القديمة (64 بت، مع التحديث SP1)، وإن كان حاسوبك Windows 10 أو 11 فحمّل النسخة الأولى. لم يُعثر على الملف؟ <a href="https://github.com/bencherifabdelkarimdz-beep/alostora-tayseer/releases/latest">افتح صفحة الإصدارات</a>. بعد التثبيت تفتح نافذة تطلب اسم مؤسستك فقط. قد يعرض Windows تحذيرًا لأن الملف جديد وغير موقَّع تجاريًا: اختر «مزيد من المعلومات» ثم «تشغيل على أي حال».</p>
-</div></section>
-
-<section class="sec" id="help"><div class="wrap">
-  <h2>حلول المشاكل الشائعة</h2>
-  <p class="sub">إن لم تجد حلًّا هنا فراسلني وأجيبك.</p>
-  <div class="how">
-    <details><summary>ثبّتُّ البرنامج ولم يظهر شيء</summary><div class="body"><p>افتح قائمة ابدأ وابحث عن «Alostora_app» أو افتح أيقونته من سطح المكتب. إن ظهر تحذير من Windows عند التثبيت فاختر «مزيد من المعلومات» ثم «تشغيل على أي حال». تأكد أيضًا أنك فككت الضغط عن الملف قبل تشغيله.</p></div></details>
-    <details><summary>كيف أفعّل البرنامج بعد الشراء؟</summary><div class="body"><p>من نافذة التفعيل في البرنامج انسخ رمز حاسوبك وأرسله إليّ، فأرسل لك مفتاحًا خاصًا به. المفتاح يعمل على ذلك الحاسوب وحده.</p></div></details>
-    <details><summary>الإملاء الصوتي لا يعمل</summary><div class="body"><p>يحتاج نموذج الصوت العربي إلى تحميل مرة واحدة عند أول استعمال، ثم يعمل بلا إنترنت. تأكد من توصيل الميكروفون ومن السماح للبرنامج باستعماله في إعدادات Windows.</p></div></details>
-    <details><summary>أريد استيراد أقسامي من ملف المنصة الرسمي</summary><div class="body"><p>من صفحة «الأقسام والتلاميذ» اضغط «استيراد من ملف المنصة (الرقمنة)» واختر ملف Excel الذي نزّلته من المنصة. ينشئ البرنامج قسمًا لكل ورقة ويضيف تلاميذه.</p></div></details>
-    <details><summary>أستاذ لا يملك تطبيق الهاتف</summary><div class="body"><p>يعطيك ملف Excel (أو فلاشة). من صفحة «الفروض والاختبارات» اضغط «استيراد ملف Excel (تلقائي)» واختر القسم والمادة.</p></div></details>
-    <details><summary>أين تُحفظ بياناتي؟</summary><div class="body"><p>على حاسوبك فقط. تأخذ نسخة احتياطية بزر واحد من الإعدادات، فاحتفظ بها على فلاشة.</p></div></details>
-    <details><summary>مشكلة أخرى</summary><div class="body"><p>راسلني على إحدى صفحاتي في قسم «تواصل» وصِف المشكلة ومعها صورة للشاشة إن أمكن.</p></div></details>
-  </div>
-</div></section>
-
-<section class="sec" id="faq"><div class="wrap">
-  <h2>أسئلة يطرحها الأساتذة</h2>
-  <p class="sub">إجابات قصيرة وصريحة.</p>
-  <div class="faq">
-    <details><summary>هل التجربة مجانية فعلًا؟</summary><div class="body"><p>نعم، بقسم واحد وبلا مدة محدودة، لتجرّب كل الأدوات على فوجك قبل أي قرار.</p></div></details>
-    <details><summary>هل بيانات تلاميذي تغادر حاسوبي؟</summary><div class="body"><p>قاعدة البيانات ملف على جهازك. لا تُرسل علامات خارجه إلا إذا فعّلتَ بنفسك ربط تطبيق الأستاذ أو الرسائل النصية.</p></div></details>
-    <details><summary>هل يرفع البرنامج الملف إلى منصة الرقمنة نيابةً عني؟</summary><div class="body"><p>لا. يجهّز لك الملف بنفس شكل نموذج المنصة، وترفعه أنت بحسابك. لا يحتاج البرنامج كلمة مرورك.</p></div></details>
-    <details><summary>هل يناسب المتوسطات والابتدائيات؟</summary><div class="body"><p>صُمّم أولًا للثانوي، ونظام التقييم يختلف بين الأطوار. اكتب لي مستواك قبل الشراء لنتأكد معًا أن الأوزان والخانات تناسبك.</p></div></details>
-    <details><summary>كيف أفعّل النسخة الكاملة؟</summary><div class="body"><p>يعطيك البرنامج رمز جهازك، ترسله لي فأرسل لك رمز تفعيل يعمل على ذلك الجهاز وحده.</p></div></details>
-  </div>
-</div></section>
-
-<style>
-.contact{padding:56px 0 40px}
-.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:20px}
-.links a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
-.links a b{display:block;color:var(--green);font-size:18px}
-.links a span{color:var(--mute);font-size:15px;direction:ltr;unicode-bidi:plaintext}
-.links a:hover{border-color:var(--gold)}
-.who{margin-top:28px;color:var(--mute);max-width:64ch}
-footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--mute);font-size:14px}
-</style>
 <section class="slogan"><p>أبسط ممّا ترى، وأعمق ممّا تظنّ<small>الأسطورة مرّ من هنا، أفسحوا الطريق</small></p></section>
 <section class="contact" id="contact"><div class="wrap">
   <h2 style="font-size:clamp(28px,4.5vw,40px);color:var(--green)">تواصل معي</h2>
-  <p class="sub" style="color:var(--mute);margin:8px 0 0">اطلب التجربة، أو رمز التفعيل، أو سؤالًا عن ملف منصتك. أكتب لك بنفسي.</p>
+  <p class="sub" style="margin:8px 0 0">اطلب تجربة، أو سعرًا، أو رمز تفعيل، أو اسأل عن أي برنامج. أكتب لك بنفسي.</p>
   <div class="links">
     <a href="https://www.facebook.com/alostoramathdz"><b>صفحة فيسبوك</b><span>alostoramathdz</span></a>
     <a href="https://www.instagram.com/alostoramathdz"><b>إنستغرام</b><span>@alostoramathdz</span></a>
     <a href="https://www.tiktok.com/@alostoramathdz"><b>تيك توك</b><span>@alostoramathdz</span></a>
     <a href="https://t.me/alostoramathdz"><b>تيليغرام</b><span>alostoramathdz</span></a>
   </div>
-  <p class="who">صاحب البرنامج: الأستاذ بن شريف عبد الكريم، أستاذ رياضيات ومطوّر برامج وتطبيقات حماية وتشفير. يطوّر البرنامج بنفسه ويصل إليه الأساتذة عبر صفحاته.</p>
+  <p class="who">صاحب البرامج: الأستاذ بن شريف عبد الكريم، أستاذ رياضيات ومطوّر برامج وتطبيقات حماية وتشفير. يطوّرها بنفسه ويصل إليه الزبائن عبر صفحاته.</p>
 </div></section>
-<footer><div class="wrap"><img src="logo-v.jpg" alt="Alostoramath" width="120" height="99" style="height:70px;width:auto;border-radius:8px;display:block;margin:0 0 10px">© 2026 الأستاذ بن شريف عبد الكريم (Alostoramath). جميع الحقوق محفوظة. البرنامج غير تابع لوزارة التربية الوطنية.</div></footer>
+<footer><div class="wrap"><img src="logo-v.jpg" alt="Alostoramath" width="120" height="99" style="height:70px;width:auto;border-radius:8px;display:block;margin:0 0 10px">© 2026 الأستاذ بن شريف عبد الكريم (Alostoramath). جميع الحقوق محفوظة. البرامج المعروضة هنا غير تابعة لوزارة التربية الوطنية ولا لأي متعامل اتصالات.</div></footer>
 </body>
 </html>
