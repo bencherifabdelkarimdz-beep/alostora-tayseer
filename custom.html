@@ -107,7 +107,7 @@ function go(e){
   e.preventDefault();
   var v=function(i){return document.getElementById(i).value.trim()};
   var err=document.getElementById('err');
-  if(v('d').length<15){err.textContent='اكتب وصفًا أوضح لبرنامجك (جملتان على الأقل).';document.getElementById('d').focus();return false}
+  if(v('d').length<15){err.textContent='اكتب وصفًا أوضح لبرنامجك (جملة كاملة على الأقل).';document.getElementById('d').focus();return false}
   err.textContent='';
   var L=['السلام عليكم أستاذ، أريد طلب برنامج خاص من متجر الأسطورة.',''];
   if(v('n'))L.push('الاسم: '+v('n'));
